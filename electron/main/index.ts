@@ -8,11 +8,14 @@ import { applyProxy } from './ipc/handlers/settings.handlers'
 let mainWindow: BrowserWindow | null = null
 
 function createMainWindow() {
+  // 图标路径：编译后 __dirname 为 dist/main，需回退到项目根目录
+  const iconPath = path.join(__dirname, '../../build/icon.png')
   mainWindow = new BrowserWindow({
     width: 1400,
     height: 900,
     minWidth: 1024,
     minHeight: 700,
+    icon: iconPath,
     webPreferences: {
       preload: path.join(__dirname, '../preload/index.js'),
       contextIsolation: true,
