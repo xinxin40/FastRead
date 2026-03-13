@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+release/          # electron-builder 打包输出
+
+# Local user data (reading data, chat history, etc.)
+FastRead-Data/
+Reading/
+
+# 内部文档与设计稿（不随开源发布）
+documents/
+UI设计/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Test scripts that may contain API keys
+test_api.py
+
+# IDE & editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Electron
+*.asar
+
+# TypeScript
+*.tsbuildinfo
+
+.cursor/
